@@ -76,25 +76,31 @@ RA=7.2KΩ, RB= 3.6KΩ
 
 
   **CIRCUIT DIAGRAM**
-<img width="1600" height="1185" alt="70931" src="https://github.com/user-attachments/assets/f5a17fde-e857-42ee-8224-68039b4fdfb2" />
-<img width="1600" height="1287" alt="70932" src="https://github.com/user-attachments/assets/4c9bbff7-1007-4684-bef6-850321064734" />
+<img width="1080" height="754" alt="WhatsApp Image 2026-12-29 at 14 40 50" src="https://github.com/user-attachments/assets/2909f85e-8160-4c42-88b6-34b838617fda" />
+<img width="1080" height="820" alt="WhatsApp Image 2026-12-29 at 14 41 03" src="https://github.com/user-attachments/assets/2003c42a-ede2-4b16-85e2-779d5a72d33d" />
+
 
 
   **MODEL GRAPH:**
-<img width="1600" height="1200" alt="70933" src="https://github.com/user-attachments/assets/7572360e-71d6-4ac0-b7c8-26d7fab0ad33" />
-<img width="1600" height="1200" alt="70934" src="https://github.com/user-attachments/assets/b19c30cc-e789-49e4-bc82-d6bd46894b22" />
+<img width="1080" height="665" alt="WhatsApp Image 2026-12-29 at 14 41 16" src="https://github.com/user-attachments/assets/b10ccf81-4a16-4835-b402-2c4a807974f0" />
+<img width="1080" height="934" alt="WhatsApp Image 2026-12-29 at 14 41 25" src="https://github.com/user-attachments/assets/cc070354-e233-43cf-ae5f-93ac4a48aca8" />
 
 
   **TABULATION:**
+<img width="1080" height="486" alt="WhatsApp Image 2026-12-29 at 14 41 57" src="https://github.com/user-attachments/assets/5520f9b0-deec-4aa8-8c08-5f355c553eb4" />
+<img width="1080" height="658" alt="WhatsApp Image 2026-12-29 at 14 42 07" src="https://github.com/user-attachments/assets/ca8a01f7-4831-4d1d-9584-30a320f7efe1" />
 
-<img width="1600" height="960" alt="70935" src="https://github.com/user-attachments/assets/e1093583-9f0e-4a01-a6ed-2f50def20517" />
- <img width="1600" height="630" alt="70936" src="https://github.com/user-attachments/assets/235c2440-aba7-4d60-9f46-02de066da8e4" />
-**RESULT**
-<img width="1034" height="1422" alt="image" src="https://github.com/user-attachments/assets/f2b5ce53-1c3b-4a6f-a80a-d29c75751fd8" />
+
+**Graph**
+<img width="890" height="1280" alt="WhatsApp Image 2026-12-29 at 14 41 43" src="https://github.com/user-attachments/assets/6ea92cad-ea08-4641-ae89-89c634cc121e" />
+
+
 
 
 **RESULT:**
 Thus the Astable and Monostable multivibrator is designed and tested using 555 timer IC
+
+<img width="1280" height="597" alt="WhatsApp Image 2026-12-29 at 14 42 19" src="https://github.com/user-attachments/assets/f282f46a-17df-4e16-b597-6881d764f104" />
 
  
 
